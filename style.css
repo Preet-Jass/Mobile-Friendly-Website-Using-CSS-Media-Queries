@@ -1,0 +1,352 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, "Segoe UI", "Helvetica Neue", Arial;
+    background-color: #f8fafc;
+}
+
+.app {
+    height: 100vh;
+    padding: 1.125rem;
+    margin: 0;
+}
+
+.logo-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.25rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #e7e9f7;
+    border-radius: 3rem;
+    margin-bottom: 0.3rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    line-height: 1.5;
+}
+
+.logo img{
+    width: 2rem;
+    border-radius: 100%;
+}
+
+.logo span {
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 1rem;
+}
+
+.menu button {
+    display: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 0.85rem;
+    cursor: pointer;
+}
+
+.menu {
+    position: relative;
+    gap: 0.5rem;
+    z-index: 10;
+}
+
+.menu-links a {
+    text-decoration: none;
+    color: #0f172a;
+    padding: 0.5rem 0.85rem;
+}
+
+.menu-links a:hover {
+    color: rgba(161, 188, 215, 0.868);
+}
+
+@media (max-width: 768px) {
+    .menu button {
+        display: inline-block;
+    }
+
+    .menu-links {
+        display: none;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1.5rem;
+        position: absolute;
+        top: 1.5rem;
+        right: 0.5rem;
+        background-color: #ffffff;
+        width: 18rem;
+        padding: 0.5rem 0.85rem;
+        border-radius: 1rem;
+        line-height: 1.5;
+        height: 50vh;
+        z-index: -1;
+    }
+    
+    .menu-links a:hover {
+        box-shadow: 0 5px 5px #f8fafc;
+        background-color: #a1bcd7;
+        color: #fff;
+        border-radius: 0.5rem;
+    }
+
+    .menu-links i {
+        margin-right: 0.5rem; 
+    }
+
+    .menu-links.show {
+        display: flex;
+    }
+}
+
+.hero-section {
+    padding: 0.5rem 0.85rem;
+    background: linear-gradient(180deg, rgba(32, 101, 168, 0.12), rgba(24, 169, 154, 0.06));
+    border-radius: 0.8rem;
+    line-height: 1.35;
+}
+
+.hero-section h1 {
+    font-size: 1.25rem;
+}
+
+.hero-section p {
+    font-size: 0.8rem;
+    opacity: 0.6;
+}
+
+.cta button {
+    background: linear-gradient(90deg, #2065a8, #18a99a);
+    padding: 0.8em 1em;
+    border-radius: 62rem;
+    border: none;
+    margin-bottom: 0.5rem;
+}
+
+.cta button a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: #fff;
+}
+
+.cta button i {
+    margin-right: 0.5rem;
+}
+
+.search-area {
+    background-color: #fff;
+    padding: 0.3rem;
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius: 0.8rem;
+    max-width: 44rem;
+}
+
+.search-area input {
+    flex: 1;
+    padding: 0.5em 0.8em;
+    border: none;
+    outline: none;
+}
+
+.search-area button {
+    background-color: #73a7b0;
+    border: none;
+    padding: 0.5em 0.8em;
+    border-radius: 80%;
+    color: #fff;
+    font-size: 1rem;
+    margin-right: 1rem;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.search-area button:hover {
+    opacity: 1;
+}
+
+.featured {
+    padding: 1rem;
+    background: linear-gradient(180deg, rgba(50, 142, 233, 0.12), rgba(49, 223, 206, 0.06));
+    border-radius: 0.625rem;
+    max-height: 80vh;
+    margin: 1rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.country-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 0.5rem;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 0.5rem;
+    flex: 1 1 300px;
+    max-width: 400px;
+    padding: 1rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(49, 52, 249, 0.247);
+}
+
+.flag img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.country-name {
+    font-weight: bold;
+    margin-top: 0.5rem;
+}
+
+.country-meta {
+    font-size: 0.875rem;
+    color: #555;
+}
+
+@media (max-width:768px) {
+    .card {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        max-width: 100%;
+        gap: 1rem;
+        padding: 0.75rem;
+    }
+    
+    .flag {
+        width: 80px;
+        height: 60px;
+        min-width: 80px;
+        margin-bottom: 0;
+    }
+    
+    .country-name {
+        font-size: 1rem;
+        margin-bottom: 0.45rem;
+    }
+    
+    .country-meta {
+        font-size: 0.85rem;
+        line-height: 1.35;
+    }
+}
+
+.stat {
+    margin: 2rem auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    max-width: 1200px;
+}
+
+.stat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: #fff;
+    border-radius: 0.75rem;
+    padding: 1.5rem 2rem;
+    min-width: 180px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.stat-card h4 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin: 0;
+}
+
+.stat-card p {
+    font-size: 0.9rem;
+    color: #4a5568;
+    margin: 0;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+    .stat {
+        padding: 1rem;
+        gap: 0.75rem;
+    }
+
+    .stat-card {
+        padding: 1.25rem;
+        min-width: calc(50% - 1rem);
+    }
+}
+.banner {
+    background: linear-gradient(180deg, rgba(50, 142, 233, 0.12), rgba(49, 223, 206, 0.06));
+    padding: 0.5rem 0.85rem;
+}
+
+.banner-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.banner-text {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.banner-text button {
+    background-color: #2065a8;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    padding: 1em 1.8em;
+    border-radius: 62rem;
+}
+
+.banner-text button:hover {
+    opacity: 0.8;
+}
+
+footer {
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+footer img {
+    width: 2rem;
+}

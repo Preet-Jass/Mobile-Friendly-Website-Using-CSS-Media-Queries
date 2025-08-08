@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+     integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="icon" href="./assets/book-atlas.png">
+     <title>WorldView — Explore Cultures & Perspectives</title>
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <div class="app">
+        <header class="logo-head">
+            <div class="logo">
+                <img src="./assets/world_view.png" alt="WV">
+                <span>World View</span>
+            </div>
+            <nav class="menu">
+                <button class="menu-toggle" id="menu-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="menu-links">
+                    <a href="/home"><i class="fa-solid fa-house-flag"></i>Home</a>
+                    <a href="/about"><i class="fa-regular fa-map"></i>About</a>
+                    <a href="/explore"><i class="fa-brands fa-fort-awesome"></i>Explore</a>
+                </div>
+            </nav>
+        </header>
+        <section class="hero-section">
+            <h1>Explore the world - one country at a time</h1>
+            <p>Facts, culture, and quick data about every country.</p>
+
+            <div class="cta">
+                <button>
+                    <a href="#"><i class="fa-brands fa-galactic-republic"></i>Start Exploring</a>
+                </button>
+            </div>
+
+            <div class="search-area">
+                <input type="text" id="search" placeholder="Search for a country...">
+                <button class="search">
+                    <i class="fa-brands fa-wpexplorer"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h3>Featured countries</h3>
+            <div class="country-cards">
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/india.png" alt="India Flag">
+                    </div>
+                    <div class="country-name">
+                        India
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 188M</span> &middot; <span>Region: Asia</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/usa.png" alt="USA Flag">
+                    </div>
+                    <div class="country-name">
+                        United States of America
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 248M</span> &middot; <span>Region: North America</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/australia.png" alt="Australia Flag">
+                    </div>
+                    <div class="country-name">
+                        Australia
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 28M</span> &middot; <span>Region: Oceania</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/netherlands.png" alt="Netherlands Flag">
+                    </div>
+                    <div class="country-name">
+                        Netherlands
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 18M</span> &middot; <span>Region: Northwestern Europe</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/japan.png" alt="Japan Flag">
+                    </div>
+                    <div class="country-name">
+                        Japan
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 121M</span> &middot; <span>Region: East Asia</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/bhutan.png" alt="Bhutan Flag">
+                    </div>
+                    <div class="country-name">
+                        Bhutan
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 0.8M</span> &middot; <span>Region: South Asia</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/france.png" alt="France Flag">
+                    </div>
+                    <div class="country-name">
+                        France
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 65M</span> &middot; <span>Region: Western Europe</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="flag">
+                        <img src="./assets/germany.png" alt="Germany Flag">
+                    </div>
+                    <div class="country-name">
+                        Germany
+                    </div>
+                    <div class="country-meta">
+                        <span>Population: 84M</span> &middot; <span>Region: Western Europe</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stat">
+            <div class="stat-card">
+                <h4>195</h4>
+                <p>Countries covered</p>
+            </div>
+            <div class="stat-card">
+                <h4>10M+</h4>
+                <p>Data Points</p>
+            </div>
+            <div class="stat-card">
+                <h4>Live</h4>
+                <p>API updates</p>
+            </div>
+        </section>
+        
+        <section class="banner">
+            <div class="banner-text">
+                Start your journey - learn about cultures, places & people.
+                <button>Explore</button>
+            </div>
+        </section>
+
+        <footer>
+               <span>&copy;</span> 2025 WorldView 
+               <img src="./assets/book-atlas.png" alt="World">
+               <span>&middot; </span> Data Sourced from REST Countries API
+        </footer>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
